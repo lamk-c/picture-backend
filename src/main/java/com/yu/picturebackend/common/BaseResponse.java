@@ -10,7 +10,7 @@ public class BaseResponse<T> {
     private String message;
     private T data;
 
-    public BaseResponse(int code, String message, T data) {
+    public BaseResponse(int code, T data,String message) {
         this.code = code;
         this.message = message;
         this.data = data;
